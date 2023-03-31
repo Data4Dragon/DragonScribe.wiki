@@ -7,4 +7,4 @@ This application is great for generating feedback, data entry, and for logging d
 
 The application is in the fledgling stages, it lacks error checking, and additional features which are currently being implemented.
 
-(https://www.youtube.com/watch?v=yUS91e1RTGM
+https://www.youtube.com/watch?v=yUS91e1RTGM
