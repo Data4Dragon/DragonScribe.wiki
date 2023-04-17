@@ -10,4 +10,5 @@ The application is in the fledgling stages, it lacks error checking, and additio
 ***Disclaimer*** 
 
 Malware samples are being used for academic research.  
-Ignore the samples, or use them in your own analysis.  By using these samples you agree that I am not responsible for any misuse -- and or damages -- intentional or unintentional.    
+Ignore the samples, or use them in your own analysis. 
+ By using these samples you agree that I am not responsible for any misuse -- and or damages -- intentional or unintentional.    
